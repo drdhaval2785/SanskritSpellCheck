@@ -1,4 +1,4 @@
-_Created: 10-08-2026 · Last updated: 05-09-2026_
+_Created: 10-08-2026 · Last updated: 30-11-2026_
 
 # Changelog
 
@@ -10,6 +10,8 @@ ready for a dated entry.
 
 ## [Unreleased]
 <!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
+
+## [1.62.1] - 2026-11-30
 
 - Added a root `AGENTS.md` agent-entrypoint stub (H4634): names itself the agent entrypoint, links [CLAUDE.md](CLAUDE.md), points at the [Uprava org standard](https://github.com/gasyoun/Uprava/blob/main/AGENTS.md).
 - **Zenodo dataset v1 MINTED (H5170, 20-09-2026, OxAlpha tier, GLM `zai-coding-plan/glm-5.3-flash`).**
