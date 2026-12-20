@@ -67,7 +67,7 @@ publication_date: "2026-09-20"
 
 source_commit: "007e0efd8b526c678e15facce99a320a0037b4b9"
 source_repo: "https://github.com/drdhaval2785/SanskritSpellCheck"
-source_branch: "master"
+source_branch: "main"
 
 doi:
   concept_doi: "10.5281/zenodo.22854022 (reserved at first upload 2026-09-20, stable across all future versions)"
